@@ -1,0 +1,61 @@
+<!-- Mi primer archivo HTML para LLAMKAY -->
+ <!DOCTYPE html>
+ <html lang="es">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plataforma de empleo">
+    <title>LLAMKAY</title>
+    <link rel="stylesheet" href="css/sttyle.css">
+ </head>
+ <body>
+    <!--Pagina de Login-->
+    <div id="loginPage" class="container">
+        <div class="auth-container">
+            <h2>Iniciar Sesión</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Correo electronico" required>
+                <input type="password" placeholder="Contraseña" requiered>
+                <button type="submit">Ingresar Datos</button>
+            </form>
+            <p class="auth-link">¿No tienes cuenta en LLAMKAY?</p>
+            <a href="#" onclick="showRegister()">Registrate aquí</a>
+        </div>
+    </div>
+
+    <!--Pagina de Registro-->
+    <div id="registerPage" class="container hidden">
+        <div class="auth-container">
+            <h2>Registro</h2>
+            <form id="RegisterForm">
+                <!--Seleeccion de tipo de Usuario-->
+                <div class="user-type">
+                    <button type="button" onclick="selectUserType('trabajador')" class="active">Trabajador</button>
+                    <button type="button" onclick="selectUserType('empresa')">Empresa</button>
+                </div>
+                
+                <!--Campos comunes para ambos tipos-->
+                <input type="email" placeholder="Correo electronico" required>
+                <input type="password" placeholder="Contraseña" required>
+
+                <!--Campos especificos de Trabajadores-->
+                <div id="trabajadorFields">
+                    <input type="text" placeholder="Nombre Completo" required>
+                    <input type="text" placeholder="Teléfono">
+                    <input type="text" placeholder="Localidad">
+
+                    <br><br>
+
+                    <!--Selector de Tipo de Formación (Opcional)-->
+                    <div class="form-group">
+                        <label>Tipo de Formación (opcional):</label>
+                        <div class="radio-group">
+                            <label></label>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+ </body>
+ </html>
